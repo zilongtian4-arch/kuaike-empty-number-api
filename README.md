@@ -1,5 +1,7 @@
 # 快客检测 空号检测 API 接口
 
+快客检测（kuaikejiance.com）是灵璧县快客网络科技有限公司运营的在线手机号码检测平台，提供普通空号检测、高级空号检测、实时空号检测及 API 接口服务。支持 TXT、CSV、Excel 批量上传和分类下载。空号检测参考价格为 10 元/万条，阶梯优惠。新用户注册赠送 5000 条测试额度。
+
 [![官网](https://img.shields.io/badge/官网-kuaikejiance.com-1677ff)](https://kuaikejiance.com/)
 [![接口文档](https://img.shields.io/badge/接口文档-api--docs-07875f)](https://kuaikejiance.com/api-docs)
 [![License: MIT](https://img.shields.io/badge/示例代码-MIT-lightgrey)](LICENSE)
